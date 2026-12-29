@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 218" width="560" height="218" role="img" aria-label="Wireless Network Behaviour Analysis — Python, PCAP, Networking">
+  <defs>
+    <linearGradient id="p4bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091625"/>
+      <stop offset="60%" stop-color="#09111b"/>
+      <stop offset="100%" stop-color="#071915"/>
+    </linearGradient>
+    <linearGradient id="p4top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="558" height="216" rx="14" fill="url(#p4bg)" stroke="#334155" stroke-opacity="0.7" stroke-width="1.2"/>
+  <rect x="1" y="1" width="558" height="3" rx="1.5" fill="url(#p4top)"/>
+
+  <!-- Wireless signal arcs & packet line schematic -->
+  <g transform="translate(390, 28)" opacity="0.9">
+    <path d="M28 62 A68 68 0 0 1 124 62" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M44 76 A46 46 0 0 1 108 76" fill="none" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M60 90 A24 24 0 0 1 92 90" fill="none" stroke="#34d399" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="76" cy="98" r="4.5" fill="#6ee7b7"/>
+
+    <!-- Layered diagnostic timeline -->
+    <line x1="16" y1="126" x2="136" y2="126" stroke="#334155" stroke-width="1.5"/>
+    <polyline points="16,126 36,126 44,114 54,134 66,120 76,126 92,126 100,116 112,126 136,126" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="76" y="148" text-anchor="middle" fill="#7dd3fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" letter-spacing="0.9">ICMP &#183; TCP &#183; DNS</text>
+  </g>
+
+  <g transform="translate(26, 26)">
+    <rect x="0" y="0" width="108" height="22" rx="11" fill="#0c1f33" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="13" cy="11" r="2.8" fill="#38bdf8"/>
+    <text x="23" y="14.8" fill="#bae6fd" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6">NETWORKING</text>
+  </g>
+
+  <text x="26" y="80" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">Wireless Network</text>
+  <text x="26" y="104" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">Behaviour Analysis</text>
+  <text x="26" y="130" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Connectivity monitoring, fault isolation &amp;</text>
+  <text x="26" y="147" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">offline PCAP/PCAPNG diagnostic reporting.</text>
+
+  <g transform="translate(26, 166)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">
+    <rect x="0" y="0" width="60" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="30" y="15.5" text-anchor="middle" fill="#cbd5e1">Python</text>
+
+    <rect x="68" y="0" width="112" height="24" rx="6" fill="#0c1f33" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="124" y="15.5" text-anchor="middle" fill="#bae6fd">PCAP / PCAPNG</text>
+
+    <rect x="188" y="0" width="90" height="24" rx="6" fill="#08211b" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="233" y="15.5" text-anchor="middle" fill="#a7f3d0">JSON / HTML</text>
+  </g>
+</svg>

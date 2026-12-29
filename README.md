@@ -1,23 +1,5 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Meenakshi Dhavaleswarapu — Computer Science Engineering Student | AI/ML & Cybersecurity" width="100%" />
-
-  <br /><br />
-
-  <a href="https://dhavaleswarapu-meenakshi.github.io/">
-    <img src="./assets/btn-portfolio.svg" alt="Explore Portfolio" height="42" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/meenakshi-dhavaleswarapu-931278300/">
-    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="42" />
-  </a>
-  &nbsp;
-  <a href="mailto:dhavaleswarapumeenakshi@gmail.com">
-    <img src="./assets/btn-email.svg" alt="Email" height="42" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Dhavaleswarapu-Meenakshi">
-    <img src="./assets/btn-github.svg" alt="GitHub" height="42" />
-  </a>
 </div>
 
 <br />
@@ -75,8 +57,9 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
         <img src="./assets/project-abuse-ring.svg" alt="Abuse Ring Sentinel" width="100%" />
       </a>
       <br />
-      <strong><a href="https://github.com/Dhavaleswarapu-Meenakshi/abuse-ring-sentinel">Abuse Ring Sentinel</a></strong> · <code>In Progress</code><br />
-      Temporal and relational AI risk detection for emerging coordinated promotional abuse. Structured with <code>backend/</code>, <code>frontend/</code>, <code>docs/</code>, and <code>scripts/</code> in Python.
+      <strong><a href="https://github.com/Dhavaleswarapu-Meenakshi/abuse-ring-sentinel">Abuse Ring Sentinel</a></strong> · <code>Research Prototype</code><br />
+      Built for the Razorpay AI Buildathon 2026 (Track 02 — AI Risk Manager). Analyzes temporal velocity and relational co-occurrence signals to surface emerging coordinated promotional-abuse campaigns.<br />
+      <sub><code>Python 3.12</code> · <code>React 18</code> · <code>backend/</code> <code>frontend/</code> <code>docs/</code> <code>scripts/</code></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Dhavaleswarapu-Meenakshi/web-vulnerability-toolkit">
@@ -84,24 +67,28 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
       </a>
       <br />
       <strong><a href="https://github.com/Dhavaleswarapu-Meenakshi/web-vulnerability-toolkit">Web Vulnerability Toolkit</a></strong> · <code>In Progress</code><br />
-      Educational web application vulnerability assessment toolkit in Python built for learning and authorized lab environments. Organized into <code>core/</code>, <code>modules/</code>, <code>analysis/</code>, and <code>report/</code>.
+      Modular, non-intrusive Python analyzer examining HTTP responses and headers for SQLi, reflected XSS, security misconfiguration, and information disclosure indicators, with structured reporting.<br />
+      <sub><code>Python</code> · <code>requests</code> · <code>re</code> · <code>urllib.parse</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Dhavaleswarapu-Meenakshi/neatnest-home-care">
-        <img src="./assets/project-neatnest.svg" alt="NeatNest Home Care" width="100%" />
+      <a href="https://github.com/Dhavaleswarapu-Meenakshi/PRAMAAN">
+        <img src="./assets/project-pramaan.svg" alt="PRAMAAN" width="100%" />
       </a>
       <br />
-      <strong><a href="https://github.com/Dhavaleswarapu-Meenakshi/neatnest-home-care">NeatNest Home Care</a></strong> · <code>Completed</code><br />
-      Responsive home cleaning business website built with HTML, CSS, and JavaScript (<code>index.html</code>, <code>styles.css</code>, <code>script.js</code>).
+      <strong><a href="https://github.com/Dhavaleswarapu-Meenakshi/PRAMAAN">PRAMAAN</a></strong> · <code>Team Project · TEAM_SMH</code><br />
+      Collaborative SIH26149 (NTRO) digital forensics and data sanitization platform implementing an <code>ERASE → RECOVER → VERIFY → RE-TEST</code> workflow with signature carving and structural validation on synthetic disk images.<br />
+      <sub><code>Python</code> · <code>Docker</code> · <code>pramaan/</code> <code>tests/</code> <code>docs/</code></sub>
     </td>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top">
+      <a href="https://github.com/Dhavaleswarapu-Meenakshi/wireless-network-behaviour-analysis">
+        <img src="./assets/project-wireless.svg" alt="Wireless Network Behaviour Analysis" width="100%" />
+      </a>
       <br />
-      <strong>More Projects &amp; Experiments</strong><br /><br />
-      Browse full source repositories and coursework on GitHub or explore the curated overview on my portfolio.<br /><br />
-      <a href="https://dhavaleswarapu-meenakshi.github.io/"><strong>Visit Portfolio &#8599;</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dhavaleswarapu-Meenakshi?tab=repositories"><strong>All Repositories &#8599;</strong></a>
-      <br /><br />
+      <strong><a href="https://github.com/Dhavaleswarapu-Meenakshi/wireless-network-behaviour-analysis">Wireless Network Behaviour Analysis</a></strong> · <code>Framework</code><br />
+      Explainable Python diagnostic framework for Wi-Fi and connectivity monitoring, layer-by-layer fault isolation (ICMP, TCP, DNS), offline <code>.pcap</code>/<code>.pcapng</code> inspection, baseline comparisons, and JSON/HTML reporting.<br />
+      <sub><code>Python</code> · <code>app/</code> <code>dashboard.py</code> <code>baselines/</code> <code>tests/</code></sub>
     </td>
   </tr>
 </table>
