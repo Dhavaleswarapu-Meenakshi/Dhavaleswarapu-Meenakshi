@@ -99,32 +99,58 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
 
 ## Experience
 
-| Organization | Role | Timeline | Summary |
-| :--- | :--- | :--- | :--- |
-| **Infosys Springboard Virtual Internship 7.0** | AI Intern | June–August 2026 | Worked on a Multi-Agent Financial Research System using Python and FastAPI. |
-| **Netrinix Academy** | Cybersecurity Intern | March–May 2026 | Practical cybersecurity internship training and foundational lab work. |
-| **RINEX** | Cybersecurity Intern | September–October 2024 | Guided cybersecurity learning focused on core defensive fundamentals. |
-| **Cisco** | Cybersecurity and Networking Virtual Intern | — | Virtual training in networking fundamentals, protocols, and core cybersecurity concepts. |
+**Infosys Springboard Virtual Internship 7.0**  
+*AI Intern · June–August 2026*
+- Developed backend modules in Python and FastAPI for a multi-agent financial research system.
+- Worked on REST APIs and PDF processing.
+
+**Netrinix Academy**  
+*Cybersecurity Intern · March–May 2026*
+- Performed vulnerability assessments and security testing in virtual lab environments.
+- Used Nmap and Wireshark for network reconnaissance and traffic analysis.
+- Evaluated security configurations and documented recommendations to fix the issues.
+
+**RINEX**  
+*Cybersecurity Intern · September–October 2024*
+- Worked in Linux-based environments to analyse system behaviour and network communication.
+- Applied vulnerability assessment and troubleshooting methods.
+
+**Cisco**  
+*Cybersecurity and Networking Virtual Intern*
+- Virtual internship focused on cybersecurity and networking.
 
 <br />
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## Achievements
+## Achievements & Recognition
 
-- **Smart India Hackathon 2024 Finalist** — Team TECH TITANS MVGR (NSG / Ministry of Home Affairs problem statement)
-- **Cisco NetAcad Riders** — Asia Pacific Silver Medal
-- **NPTEL Cyber Security and Privacy** — **90%** *(July–October 2026)*
-- **NPTEL Ethical Hacking** — **90%**
-- **Academic Top-Three Recognition** — B.Tech CSE cohort
+- **Smart India Hackathon 2024 Finalist**  
+  Team TECH TITANS MVGR · NSG / Ministry of Home Affairs problem statement.
+- **Cisco NetAcad Riders**  
+  Asia Pacific Silver Medal.
+- **NPTEL Cyber Security and Privacy**  
+  90% · July–October 2026.
+- **NPTEL Ethical Hacking**  
+  90%.
+- **Academic Recognition**  
+  Top-three recognition in the B.Tech CSE cohort.
 
-### Coursework
+<br />
 
-*Listed separately from professional certifications:*
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-- **Red Hat Academy:** Red Hat Linux System Administration I and II (RH124 and RH134)
-- **Cisco Networking Academy:** CCNA 1–3 coursework
-- **Cisco Networking Academy:** Python Essentials 1–2 coursework
+## Relevant Coursework
+
+**Red Hat Academy**
+- Red Hat Linux System Administration I (RH124)
+- Red Hat Linux System Administration II (RH134)
+
+**Cisco Networking Academy**
+- CCNA 1–3 coursework
+- Python Essentials 1–2
+
+*Coursework listed here should not be interpreted as professional certifications.*
 
 <br />
 
@@ -132,8 +158,11 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
 
 ## Education
 
-**B.Tech in Computer Science and Engineering**  
-Maharaj Vijayaram Gajapathi Raj College of Engineering (Autonomous) · Vizianagaram, India  
+**B.Tech · Computer Science and Engineering**
+
+Maharaj Vijayaram Gajapathi Raj College of Engineering (Autonomous)  
+Vizianagaram, India
+
 **2023–2027** · **CGPA: 9.49/10**
 
 <br />
