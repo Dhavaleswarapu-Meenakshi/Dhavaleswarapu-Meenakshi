@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="Technical Skills grouped by AI/ML &amp; Data, Cybersecurity &amp; Systems, Languages &amp; Web, and APIs, Databases &amp; Tooling">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090c15"/>
+      <stop offset="100%" stop-color="#070a11"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="224" rx="14" fill="url(#tsBg)" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Column 1: AI / ML & Data -->
+  <g transform="translate(26, 26)">
+    <rect x="0" y="0" width="272" height="174" rx="10" fill="#0d111d" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="20" cy="24" r="3.5" fill="#a78bfa"/>
+    <text x="32" y="28" fill="#c4b5fd" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">AI / ML &amp; DATA</text>
+
+    <g transform="translate(16, 48)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e2e8f0">
+      <rect x="0" y="0" width="84" height="28" rx="6" fill="#18122e" stroke="#8b5cf6" stroke-opacity="0.38"/>
+      <text x="42" y="18.5" text-anchor="middle">Python</text>
+
+      <rect x="92" y="0" width="82" height="28" rx="6" fill="#18122e" stroke="#8b5cf6" stroke-opacity="0.38"/>
+      <text x="133" y="18.5" text-anchor="middle">Pandas</text>
+
+      <rect x="0" y="38" width="80" height="28" rx="6" fill="#18122e" stroke="#8b5cf6" stroke-opacity="0.38"/>
+      <text x="40" y="56.5" text-anchor="middle">NumPy</text>
+
+      <rect x="88" y="38" width="122" height="28" rx="6" fill="#18122e" stroke="#8b5cf6" stroke-opacity="0.38"/>
+      <text x="149" y="56.5" text-anchor="middle">scikit-learn</text>
+
+      <rect x="0" y="76" width="96" height="28" rx="6" fill="#18122e" stroke="#8b5cf6" stroke-opacity="0.38"/>
+      <text x="48" y="94.5" text-anchor="middle">NetworkX</text>
+    </g>
+  </g>
+
+  <!-- Column 2: Cybersecurity & Systems -->
+  <g transform="translate(318, 26)">
+    <rect x="0" y="0" width="272" height="174" rx="10" fill="#0d111d" stroke="#10b981" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="20" cy="24" r="3.5" fill="#34d399"/>
+    <text x="32" y="28" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">SECURITY &amp; SYSTEMS</text>
+
+    <g transform="translate(16, 48)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#e2e8f0">
+      <rect x="0" y="0" width="74" height="28" rx="6" fill="#071f1a" stroke="#10b981" stroke-opacity="0.38"/>
+      <text x="37" y="18.5" text-anchor="middle">Linux</text>
+
+      <rect x="0" y="38" width="238" height="28" rx="6" fill="#071f1a" stroke="#10b981" stroke-opacity="0.38"/>
+      <text x="119" y="56.5" text-anchor="middle">Networking &amp; OS Fundamentals</text>
+
+      <rect x="0" y="76" width="166" height="28" rx="6" fill="#071f1a" stroke="#10b981" stroke-opacity="0.38"/>
+      <text x="83" y="94.5" text-anchor="middle">Web Security Basics</text>
+    </g>
+  </g>
+
+  <!-- Column 3: Languages & Web -->
+  <g transform="translate(610, 26)">
+    <rect x="0" y="0" width="272" height="174" rx="10" fill="#0d111d" stroke="#3b82f6" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="20" cy="24" r="3.5" fill="#60a5fa"/>
+    <text x="32" y="28" fill="#93c5fd" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">LANGUAGES &amp; WEB</text>
+
+    <g transform="translate(16, 48)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e2e8f0">
+      <rect x="0" y="0" width="82" height="28" rx="6" fill="#0f1b33" stroke="#3b82f6" stroke-opacity="0.38"/>
+      <text x="41" y="18.5" text-anchor="middle">Python</text>
+
+      <rect x="90" y="0" width="66" height="28" rx="6" fill="#0f1b33" stroke="#3b82f6" stroke-opacity="0.38"/>
+      <text x="123" y="18.5" text-anchor="middle">Java</text>
+
+      <rect x="0" y="38" width="110" height="28" rx="6" fill="#0f1b33" stroke="#3b82f6" stroke-opacity="0.38"/>
+      <text x="55" y="56.5" text-anchor="middle">JavaScript</text>
+
+      <rect x="118" y="38" width="110" height="28" rx="6" fill="#0f1b33" stroke="#3b82f6" stroke-opacity="0.38"/>
+      <text x="173" y="56.5" text-anchor="middle">HTML &amp; CSS</text>
+
+      <rect x="0" y="76" width="58" height="28" rx="6" fill="#0f1b33" stroke="#3b82f6" stroke-opacity="0.38"/>
+      <text x="29" y="94.5" text-anchor="middle">SQL</text>
+    </g>
+  </g>
+
+  <!-- Column 4: APIs, Databases & Tools -->
+  <g transform="translate(902, 26)">
+    <rect x="0" y="0" width="272" height="174" rx="10" fill="#0d111d" stroke="#64748b" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="20" cy="24" r="3.5" fill="#94a3b8"/>
+    <text x="32" y="28" fill="#cbd5e1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">APIS, DB &amp; TOOLS</text>
+
+    <g transform="translate(16, 48)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e2e8f0">
+      <rect x="0" y="0" width="84" height="28" rx="6" fill="#131926" stroke="#475569"/>
+      <text x="42" y="18.5" text-anchor="middle">FastAPI</text>
+
+      <rect x="92" y="0" width="102" height="28" rx="6" fill="#131926" stroke="#475569"/>
+      <text x="143" y="18.5" text-anchor="middle">REST APIs</text>
+
+      <rect x="0" y="38" width="76" height="28" rx="6" fill="#131926" stroke="#475569"/>
+      <text x="38" y="56.5" text-anchor="middle">MySQL</text>
+
+      <rect x="84" y="38" width="78" height="28" rx="6" fill="#131926" stroke="#475569"/>
+      <text x="123" y="56.5" text-anchor="middle">SQLite</text>
+
+      <rect x="0" y="76" width="128" height="28" rx="6" fill="#131926" stroke="#475569"/>
+      <text x="64" y="94.5" text-anchor="middle">Git &amp; GitHub</text>
+    </g>
+  </g>
+</svg>

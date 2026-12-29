@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="Areas of Interest: Artificial Intelligence &amp; Machine Learning and Cybersecurity">
+  <defs>
+    <linearGradient id="aiCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c1d"/>
+      <stop offset="100%" stop-color="#0a0e18"/>
+    </linearGradient>
+    <linearGradient id="cyberCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081614"/>
+      <stop offset="100%" stop-color="#0a0e18"/>
+    </linearGradient>
+    <linearGradient id="bridgeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Card: AI & ML -->
+  <rect x="2" y="2" width="546" height="222" rx="14" fill="url(#aiCardGrad)" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="2" y="2" width="546" height="3" rx="1.5" fill="#8b5cf6" fill-opacity="0.75"/>
+
+  <g transform="translate(30, 30)">
+    <!-- Minimal neural glyph -->
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#1e1536" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1"/>
+    <line x1="12" y1="12" x2="26" y2="19" stroke="#a78bfa" stroke-width="1.4"/>
+    <line x1="12" y1="26" x2="26" y2="19" stroke="#a78bfa" stroke-width="1.4"/>
+    <circle cx="12" cy="12" r="2.8" fill="#c4b5fd"/>
+    <circle cx="12" cy="26" r="2.8" fill="#c4b5fd"/>
+    <circle cx="26" cy="19" r="3" fill="#60a5fa"/>
+
+    <text x="52" y="14" fill="#a78bfa" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4">DOMAIN 01</text>
+    <text x="52" y="34" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700">AI &amp; Machine Learning</text>
+
+    <text x="0" y="70" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Exploring applied machine learning, graph-based pattern analysis,</text>
+    <text x="0" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">multi-agent workflows, and practical data science in Python.</text>
+
+    <g transform="translate(0, 118)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#cbd5e1">
+      <circle cx="5" cy="-4" r="2.5" fill="#a78bfa"/>
+      <text x="16" y="0">Machine learning fundamentals</text>
+      <circle cx="268" cy="-4" r="2.5" fill="#60a5fa"/>
+      <text x="279" y="0">Relational &amp; temporal analysis</text>
+
+      <circle cx="5" cy="26" r="2.5" fill="#a78bfa"/>
+      <text x="16" y="30">Multi-agent AI workflows</text>
+      <circle cx="268" cy="26" r="2.5" fill="#60a5fa"/>
+      <text x="279" y="30">Pandas, NumPy &amp; NetworkX</text>
+    </g>
+  </g>
+
+  <!-- Center Intersection Bridge -->
+  <line x1="548" y1="113" x2="652" y2="113" stroke="url(#bridgeLine)" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <rect x="562" y="98" width="76" height="30" rx="15" fill="#0d1320" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="600" y="117" text-anchor="middle" fill="#93c5fd" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.8">AI &#215; SEC</text>
+
+  <!-- Right Card: Cybersecurity -->
+  <rect x="652" y="2" width="546" height="222" rx="14" fill="url(#cyberCardGrad)" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="652" y="2" width="546" height="3" rx="1.5" fill="#10b981" fill-opacity="0.75"/>
+
+  <g transform="translate(680, 30)">
+    <!-- Minimal shield glyph -->
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#08211b" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M19 8 L28 12 L28 20 C28 25.5 23.8 29.2 19 31 C14.2 29.2 10 25.5 10 20 L10 12 Z" fill="none" stroke="#34d399" stroke-width="1.6"/>
+    <circle cx="19" cy="19" r="2.2" fill="#6ee7b7"/>
+
+    <text x="52" y="14" fill="#34d399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4">DOMAIN 02</text>
+    <text x="52" y="34" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Cybersecurity</text>
+
+    <text x="0" y="70" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Building foundations in web application security, networking,</text>
+    <text x="0" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Linux system administration, and ethical security learning.</text>
+
+    <g transform="translate(0, 118)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#cbd5e1">
+      <circle cx="5" cy="-4" r="2.5" fill="#34d399"/>
+      <text x="16" y="0">Web security basics</text>
+      <circle cx="236" cy="-4" r="2.5" fill="#14b8a6"/>
+      <text x="247" y="0">Vulnerability assessment</text>
+
+      <circle cx="5" cy="26" r="2.5" fill="#34d399"/>
+      <text x="16" y="30">Networking &amp; OS basics</text>
+      <circle cx="236" cy="26" r="2.5" fill="#14b8a6"/>
+      <text x="247" y="30">Linux administration basics</text>
+    </g>
+  </g>
+</svg>

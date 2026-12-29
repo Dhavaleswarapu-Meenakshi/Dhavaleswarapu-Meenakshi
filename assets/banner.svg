@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Meenakshi Dhavaleswarapu — Computer Science Engineering Student, AI/ML and Cybersecurity">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="52%" stop-color="#0a0e18"/>
+      <stop offset="100%" stop-color="#071012"/>
+    </linearGradient>
+
+    <radialGradient id="aiGlow" cx="18%" cy="24%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cyberGlow" cx="84%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#0d9488" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="72%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+
+    <linearGradient id="edgeBridge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="328" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="330" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="330" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="330" fill="url(#aiGlow)"/>
+    <rect x="0" y="0" width="1200" height="330" fill="url(#cyberGlow)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#borderGrad)"/>
+
+    <!-- Subtle corner telemetry markers -->
+    <g fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4" opacity="0.65">
+      <text x="58" y="34">00 // PROFILE</text>
+      <text x="1142" y="34" text-anchor="end">VIZIANAGARAM, INDIA</text>
+    </g>
+
+    <!-- Left typography block -->
+    <g transform="translate(58, 86)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="322" height="26" rx="13" fill="#0f1523" stroke="#334155" stroke-width="1"/>
+      <circle cx="14" cy="13" r="3.5" fill="#8b5cf6"/>
+      <circle cx="24" cy="13" r="3.5" fill="#10b981"/>
+      <text x="38" y="17" fill="#cbd5e1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.3">AI/ML &#215; CYBERSECURITY &#215; CS</text>
+
+      <!-- Name -->
+      <text x="0" y="84" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Meenakshi Dhavaleswarapu</text>
+
+      <!-- Role -->
+      <text x="0" y="118" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.1">Computer Science Engineering Student</text>
+
+      <!-- Domain pills -->
+      <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="92" height="30" rx="7" fill="#1e1536" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#a78bfa"/>
+        <text x="28" y="19.5" fill="#ddd6fe" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">AI / ML</text>
+
+        <text x="108" y="20" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">|</text>
+
+        <rect x="124" y="0" width="138" height="30" rx="7" fill="#08211b" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+        <circle cx="141" cy="15" r="3" fill="#34d399"/>
+        <text x="152" y="19.5" fill="#a7f3d0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">Cybersecurity</text>
+      </g>
+
+      <!-- Footer metadata -->
+      <text x="0" y="205" fill="#94a3b8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.4">B.Tech CSE &#183; MVGR College of Engineering (Autonomous) &#183; 2023&#8211;2027 &#183; CGPA 9.49/10</text>
+    </g>
+
+    <!-- Right abstract neural-network x cybersecurity geometry -->
+    <g transform="translate(765, 22)">
+      <!-- Subtle orbital rings -->
+      <circle cx="242" cy="146" r="126" fill="none" stroke="#334155" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="242" cy="146" r="96" fill="none" stroke="#10b981" stroke-opacity="0.18" stroke-width="1"/>
+      <circle cx="242" cy="146" r="64" fill="none" stroke="#3b82f6" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="2 5"/>
+
+      <!-- Left neural graph edges (Violet / Blue) -->
+      <g stroke-width="1.2" opacity="0.72">
+        <line x1="28" y1="74" x2="96" y2="56" stroke="#8b5cf6"/>
+        <line x1="28" y1="74" x2="104" y2="128" stroke="#6366f1"/>
+        <line x1="16" y1="148" x2="96" y2="56" stroke="#7c3aed" stroke-opacity="0.45"/>
+        <line x1="16" y1="148" x2="104" y2="128" stroke="#8b5cf6"/>
+        <line x1="16" y1="148" x2="96" y2="208" stroke="#3b82f6"/>
+        <line x1="36" y1="226" x2="104" y2="128" stroke="#6366f1" stroke-opacity="0.4"/>
+        <line x1="36" y1="226" x2="96" y2="208" stroke="#3b82f6"/>
+
+        <!-- Bridge edges connecting AI constellation to Cyber mesh -->
+        <line x1="96" y1="56" x2="196" y2="76" stroke="url(#edgeBridge)"/>
+        <line x1="104" y1="128" x2="196" y2="76" stroke="url(#edgeBridge)" stroke-opacity="0.55"/>
+        <line x1="104" y1="128" x2="178" y2="146" stroke="url(#edgeBridge)" stroke-width="1.5"/>
+        <line x1="104" y1="128" x2="196" y2="216" stroke="url(#edgeBridge)" stroke-opacity="0.55"/>
+        <line x1="96" y1="208" x2="196" y2="216" stroke="url(#edgeBridge)"/>
+        <line x1="96" y1="208" x2="178" y2="146" stroke="url(#edgeBridge)" stroke-opacity="0.4"/>
+      </g>
+
+      <!-- Cyber hexagonal shield mesh (Emerald) -->
+      <polygon points="242,58 318,102 318,190 242,234 166,190 166,102" fill="#071a16" fill-opacity="0.52" stroke="#10b981" stroke-opacity="0.52" stroke-width="1.4"/>
+      <polygon points="242,84 296,115 296,177 242,208 188,177 188,115" fill="none" stroke="#34d399" stroke-opacity="0.3" stroke-width="1"/>
+
+      <!-- Internal shield topology edges -->
+      <g stroke="#10b981" stroke-opacity="0.4" stroke-width="1">
+        <line x1="242" y1="58" x2="242" y2="234"/>
+        <line x1="166" y1="102" x2="318" y2="190"/>
+        <line x1="318" y1="102" x2="166" y2="190"/>
+        <line x1="242" y1="146" x2="350" y2="96" stroke-opacity="0.32" stroke-dasharray="3 4"/>
+        <line x1="242" y1="146" x2="358" y2="188" stroke-opacity="0.32" stroke-dasharray="3 4"/>
+        <line x1="318" y1="102" x2="350" y2="96" stroke-opacity="0.55"/>
+        <line x1="318" y1="190" x2="358" y2="188" stroke-opacity="0.55"/>
+      </g>
+
+      <!-- Center minimal lock / nexus mark -->
+      <circle cx="242" cy="146" r="22" fill="#091318" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2"/>
+      <path d="M234 146 L234 140 A8 8 0 0 1 250 140 L250 146" fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="231" y="146" width="22" height="14" rx="3" fill="#0f2924" stroke="#34d399" stroke-width="1.4"/>
+      <circle cx="242" cy="153" r="1.8" fill="#a7f3d0"/>
+
+      <!-- AI constellation nodes -->
+      <g>
+        <circle cx="28" cy="74" r="5" fill="#1e1536" stroke="#a78bfa" stroke-width="1.6"/>
+        <circle cx="16" cy="148" r="6" fill="#1e1536" stroke="#8b5cf6" stroke-width="1.8"/>
+        <circle cx="36" cy="226" r="5" fill="#172554" stroke="#60a5fa" stroke-width="1.6"/>
+        <circle cx="96" cy="56" r="6.5" fill="#1e1536" stroke="#c4b5fd" stroke-width="1.8"/>
+        <circle cx="104" cy="128" r="8" fill="#172554" stroke="#818cf8" stroke-width="2"/>
+        <circle cx="104" cy="128" r="3" fill="#e0e7ff"/>
+        <circle cx="96" cy="208" r="6.5" fill="#172554" stroke="#60a5fa" stroke-width="1.8"/>
+      </g>
+
+      <!-- Cyber mesh perimeter nodes -->
+      <g>
+        <circle cx="242" cy="58" r="4.5" fill="#06221c" stroke="#34d399" stroke-width="1.6"/>
+        <circle cx="318" cy="102" r="4.5" fill="#06221c" stroke="#34d399" stroke-width="1.6"/>
+        <circle cx="318" cy="190" r="4.5" fill="#06221c" stroke="#34d399" stroke-width="1.6"/>
+        <circle cx="242" cy="234" r="4.5" fill="#06221c" stroke="#34d399" stroke-width="1.6"/>
+        <circle cx="166" cy="190" r="4.5" fill="#06221c" stroke="#34d399" stroke-width="1.6"/>
+        <circle cx="166" cy="102" r="4.5" fill="#06221c" stroke="#34d399" stroke-width="1.6"/>
+        <circle cx="178" cy="146" r="4" fill="#0c1d2e" stroke="#60a5fa" stroke-width="1.5"/>
+        <circle cx="196" cy="76" r="3.5" fill="#0c1d2e" stroke="#60a5fa" stroke-width="1.4"/>
+        <circle cx="196" cy="216" r="3.5" fill="#0c1d2e" stroke="#60a5fa" stroke-width="1.4"/>
+        <circle cx="350" cy="96" r="3.8" fill="#06221c" stroke="#10b981" stroke-width="1.5"/>
+        <circle cx="358" cy="188" r="3.8" fill="#06221c" stroke="#10b981" stroke-width="1.5"/>
+      </g>
+
+      <!-- Minimal schematic labels -->
+      <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.2" opacity="0.72">
+        <text x="14" y="264" fill="#a78bfa">NEURAL.GRAPH</text>
+        <text x="200" y="264" fill="#6ee7b7">SHIELD.MESH</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="328" rx="18" fill="none" stroke="url(#borderGrad)" stroke-opacity="0.45" stroke-width="1.2"/>
+</svg>
