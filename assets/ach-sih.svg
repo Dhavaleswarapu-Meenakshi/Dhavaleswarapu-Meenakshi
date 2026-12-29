@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 156" width="560" height="156" role="img" aria-label="Smart India Hackathon 2024 Finalist — Team TECH TITANS MVGR, NSG / Ministry of Home Affairs">
+  <defs>
+    <linearGradient id="a1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071b16"/>
+      <stop offset="60%" stop-color="#0a121e"/>
+      <stop offset="100%" stop-color="#0c1528"/>
+    </linearGradient>
+    <linearGradient id="a1top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="558" height="154" rx="14" fill="url(#a1bg)" stroke="#334155" stroke-opacity="0.72" stroke-width="1.2"/>
+  <rect x="1" y="1" width="558" height="3.5" rx="1.5" fill="url(#a1top)"/>
+
+  <!-- Subtle geometric trophy / shield motif -->
+  <g transform="translate(454, 30)" opacity="0.72">
+    <polygon points="44,6 82,28 82,72 44,94 6,72 6,28" fill="#06221c" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="M30 34 H58 V46 C58 55 52 62 44 62 C36 62 30 55 30 46 Z" fill="none" stroke="#6ee7b7" stroke-width="1.7"/>
+    <line x1="44" y1="62" x2="44" y2="72" stroke="#6ee7b7" stroke-width="1.7"/>
+    <line x1="34" y1="72" x2="54" y2="72" stroke="#6ee7b7" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(26, 26)">
+    <rect x="0" y="0" width="128" height="22" rx="11" fill="#08211b" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="13" cy="11" r="2.8" fill="#34d399"/>
+    <text x="23" y="14.8" fill="#a7f3d0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6">SIH 2024 &#183; FINALIST</text>
+
+    <text x="0" y="58" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.2">Smart India Hackathon 2024</text>
+    <text x="0" y="84" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">National Finalist &#183; Team TECH TITANS MVGR</text>
+    <text x="0" y="106" fill="#94a3b8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">NSG / Ministry of Home Affairs Problem Statement</text>
+  </g>
+</svg>

@@ -4,8 +4,6 @@
 
 <br />
 
-<img src="./assets/divider.svg" alt="" width="100%" />
-
 ## About Me
 
 I am a final-year **B.Tech Computer Science and Engineering** student at **Maharaj Vijayaram Gajapathi Raj College of Engineering (Autonomous)** (`2023–2027` · **CGPA: 9.49/10**) in **Vizianagaram, India**.
@@ -13,8 +11,6 @@ I am a final-year **B.Tech Computer Science and Engineering** student at **Mahar
 My work sits across **Artificial Intelligence & Machine Learning** and **Cybersecurity**—combining practical Python development and data-driven analysis with foundational security, networking, and Linux systems knowledge. I prefer building grounded, verifiable projects and documenting what is actually implemented.
 
 <br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Areas of Interest
 
@@ -24,15 +20,11 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
 
 <br />
 
-<img src="./assets/divider.svg" alt="" width="100%" />
-
 ## Tech Stack
 
 <div align="center">
   <img src="./assets/tech-stack.svg" alt="Technical skills grouped across AI/ML & Data, Security & Systems, Languages & Web, and APIs, Databases & Tools" width="100%" />
 </div>
-
-<br />
 
 <details>
   <summary>View as plain text</summary>
@@ -45,8 +37,6 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
 </details>
 
 <br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Featured Projects
 
@@ -95,79 +85,138 @@ My work sits across **Artificial Intelligence & Machine Learning** and **Cyberse
 
 <br />
 
-<img src="./assets/divider.svg" alt="" width="100%" />
-
 ## Experience
 
-**Infosys Springboard Virtual Internship 7.0**  
-*AI Intern · June–August 2026*
-- Developed backend modules in Python and FastAPI for a multi-agent financial research system.
-- Worked on REST APIs and PDF processing.
-
-**Netrinix Academy**  
-*Cybersecurity Intern · March–May 2026*
-- Performed vulnerability assessments and security testing in virtual lab environments.
-- Used Nmap and Wireshark for network reconnaissance and traffic analysis.
-- Evaluated security configurations and documented recommendations to fix the issues.
-
-**RINEX**  
-*Cybersecurity Intern · September–October 2024*
-- Worked in Linux-based environments to analyse system behaviour and network communication.
-- Applied vulnerability assessment and troubleshooting methods.
-
-**Cisco**  
-*Cybersecurity and Networking Virtual Intern*
-- Virtual internship focused on cybersecurity and networking.
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <img src="./assets/exp-infosys.svg" alt="Infosys Springboard Virtual Internship 7.0 — AI Intern, June–August 2026" width="100%" />
+      <br />
+      <sub>
+        <strong>Infosys Springboard Virtual Internship 7.0</strong> · <em>AI Intern</em> · <code>June–August 2026</code><br />
+        • Developed backend modules in Python and FastAPI for a multi-agent financial research system.<br />
+        • Worked on REST APIs and PDF processing.
+      </sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="./assets/exp-netrinix.svg" alt="Netrinix Academy — Cybersecurity Intern, March–May 2026" width="100%" />
+      <br />
+      <sub>
+        <strong>Netrinix Academy</strong> · <em>Cybersecurity Intern</em> · <code>March–May 2026</code><br />
+        • Performed vulnerability assessments and security testing in virtual lab environments.<br />
+        • Used Nmap and Wireshark for network reconnaissance and traffic analysis.<br />
+        • Evaluated security configurations and documented recommendations.
+      </sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="./assets/exp-rinex.svg" alt="RINEX — Cybersecurity Intern, September–October 2024" width="100%" />
+      <br />
+      <sub>
+        <strong>RINEX</strong> · <em>Cybersecurity Intern</em> · <code>September–October 2024</code><br />
+        • Worked in Linux-based environments to analyse system behaviour and network communication.<br />
+        • Applied vulnerability assessment and troubleshooting methods.
+      </sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="./assets/exp-cisco.svg" alt="Cisco — Cybersecurity and Networking Virtual Intern" width="100%" />
+      <br />
+      <sub>
+        <strong>Cisco</strong> · <em>Cybersecurity and Networking Virtual Intern</em><br />
+        • Virtual internship focused on cybersecurity and networking.
+      </sub>
+    </td>
+  </tr>
+</table>
 
 <br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Achievements & Recognition
 
-- **Smart India Hackathon 2024 Finalist**  
-  Team TECH TITANS MVGR · NSG / Ministry of Home Affairs problem statement.
-- **Cisco NetAcad Riders**  
-  Asia Pacific Silver Medal.
-- **NPTEL Cyber Security and Privacy**  
-  90% · July–October 2026.
-- **NPTEL Ethical Hacking**  
-  90%.
-- **Academic Recognition**  
-  Top-three recognition in the B.Tech CSE cohort.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/ach-sih.svg" alt="Smart India Hackathon 2024 Finalist — Team TECH TITANS MVGR" width="100%" />
+      <br />
+      <sub><strong>Smart India Hackathon 2024 Finalist</strong> · Team TECH TITANS MVGR, NSG / Ministry of Home Affairs problem statement.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/ach-cisco-medal.svg" alt="Cisco NetAcad Riders — Asia Pacific Silver Medal" width="100%" />
+      <br />
+      <sub><strong>Cisco NetAcad Riders</strong> · Asia Pacific Silver Medal.</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="./assets/ach-nptel-privacy.svg" alt="NPTEL Cyber Security and Privacy — 90%, July–October 2026" width="100%" />
+      <br />
+      <sub><strong>NPTEL Cyber Security and Privacy</strong> · 90% · July–October 2026.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/ach-nptel-eh.svg" alt="NPTEL Ethical Hacking — 90%" width="100%" />
+      <br />
+      <sub><strong>NPTEL Ethical Hacking</strong> · 90%.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/ach-academic.svg" alt="Academic Top-Three Recognition — B.Tech CSE Cohort" width="100%" />
+      <br />
+      <sub><strong>Academic Top-Three Recognition</strong> · B.Tech CSE cohort.</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Relevant Coursework
 
-**Red Hat Academy**
-- Red Hat Linux System Administration I (RH124)
-- Red Hat Linux System Administration II (RH134)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/course-redhat.svg" alt="Red Hat Academy Coursework — RH124 and RH134" width="100%" />
+      <br />
+      <sub>
+        <strong>Red Hat Academy</strong><br />
+        • <code>RH124</code> Red Hat Linux System Administration I<br />
+        • <code>RH134</code> Red Hat Linux System Administration II
+      </sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/course-cisco.svg" alt="Cisco Networking Academy Coursework — CCNA 1–3 and Python Essentials 1–2" width="100%" />
+      <br />
+      <sub>
+        <strong>Cisco Networking Academy</strong><br />
+        • <code>CCNA 1–3</code> Networking coursework<br />
+        • <code>Python Essentials 1–2</code> Programming coursework
+      </sub>
+    </td>
+  </tr>
+</table>
 
-**Cisco Networking Academy**
-- CCNA 1–3 coursework
-- Python Essentials 1–2
-
-*Coursework listed here should not be interpreted as professional certifications.*
+<p align="center"><sub><em>Note: Coursework listed above represents academic and training study, not professional certifications.</em></sub></p>
 
 <br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Education
 
-**B.Tech · Computer Science and Engineering**
-
-Maharaj Vijayaram Gajapathi Raj College of Engineering (Autonomous)  
-Vizianagaram, India
-
-**2023–2027** · **CGPA: 9.49/10**
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <img src="./assets/education-card.svg" alt="B.Tech in Computer Science and Engineering — Maharaj Vijayaram Gajapathi Raj College of Engineering (Autonomous), Vizianagaram, India, 2023–2027, CGPA 9.49/10" width="100%" />
+      <br />
+      <sub><strong>B.Tech in Computer Science and Engineering</strong> · Maharaj Vijayaram Gajapathi Raj College of Engineering (Autonomous), Vizianagaram, India · <code>2023–2027</code> · <strong>CGPA: 9.49/10</strong></sub>
+    </td>
+  </tr>
+</table>
 
 <br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Connect With Me
 
